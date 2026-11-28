@@ -1,0 +1,8 @@
+site_name: AI Visibility Tracking Handbook
+site_url: https://ai-visibility-tracking-handbook.readthedocs.io/en/latest/
+repo_url: https://github.com/richexplorer/ai-visibility-tracking-handbook
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Reading the results: reading-results.md
